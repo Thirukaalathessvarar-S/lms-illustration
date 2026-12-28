@@ -1,0 +1,12 @@
+{
+  "name": "LMS palette",
+  "colours": {
+    "green":   "#5E8C31",
+    "slate":   "#3A5A7A",
+    "mustard": "#E0B23A",
+    "cream":   "#F6F1E8",
+    "sage":    "#A7B8B3",
+    "teak":    "#8A5A3B"
+  },
+  "banned": ["white", "black", "orange", "any colour not listed above"]
+}

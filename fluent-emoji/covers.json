@@ -1,0 +1,82 @@
+{
+  "size": 128,
+  "float": { "distance": 5, "seconds": 3 },
+  "covers": [
+    {
+      "slug": "web-design",
+      "title": "Web Design",
+      "parts": [
+        { "emoji": "Desktop computer", "x": 4, "y": 4, "size": 96,
+          "colours": { "#9B9B9B": "slate", "#BEBEBE": "sage", "#7167A4": "slate", "#26C9FC": "green" } },
+        { "emoji": "Paintbrush", "x": 66, "y": 66, "size": 58, "float": true,
+          "colours": { "#FFB02E": "mustard", "#D3D3D3": "sage", "#F92F60": "teak" } }
+      ]
+    },
+    {
+      "slug": "graphic-design",
+      "title": "Graphic Design",
+      "parts": [
+        { "emoji": "Artist palette", "x": 4, "y": 4, "size": 96,
+          "colours": { "#FBB8AB": "mustard", "#8D65C5": "slate", "#F70A8D": "teak", "#00D26A": "green", "#3F5FFF": "cream" } },
+        { "emoji": "Pencil", "x": 66, "y": 66, "size": 58, "float": true,
+          "colours": { "#FF822D": "green", "#FFCE7C": "cream", "#402A32": "slate", "#F92F60": "teak", "#D3D3D3": "sage" } }
+      ]
+    },
+    {
+      "slug": "personal-development",
+      "title": "Personal Development",
+      "parts": [
+        { "emoji": "Seedling", "x": 4, "y": 28, "size": 96,
+          "colours": { "#86D72F": "green", "#6D4534": "teak" } },
+        { "emoji": "Sparkles", "x": 68, "y": 0, "size": 56, "float": true,
+          "colours": { "#F9C23C": "mustard" } }
+      ]
+    },
+    {
+      "slug": "it-and-software",
+      "title": "IT and Software",
+      "parts": [
+        { "emoji": "Laptop", "x": 4, "y": 4, "size": 96,
+          "colours": { "#D3D3D3": "sage", "#7167A4": "slate", "#26C9FC": "green", "#9B9B9B": "slate" } },
+        { "emoji": "Gear", "x": 66, "y": 66, "size": 58, "float": true,
+          "colours": { "#B4ACBC": "mustard", "#998EA4": "teak", "#CDC4D6": "mustard" } }
+      ]
+    },
+    {
+      "slug": "sales-marketing",
+      "title": "Sales Marketing",
+      "parts": [
+        { "emoji": "Megaphone", "x": 4, "y": 4, "size": 96,
+          "colours": { "#FFB02E": "teak", "#F9C23C": "mustard" } },
+        { "emoji": "Bullseye", "x": 66, "y": 66, "size": 58, "float": true,
+          "colours": { "#F4F4F4": "cream", "#F8312F": "green", "#9B9B9B": "slate", "#46A4FB": "slate", "#50E2FF": "sage" } }
+      ]
+    },
+    {
+      "slug": "art-and-humanities",
+      "title": "Art & Humanities",
+      "parts": [
+        { "emoji": "Performing arts", "x": 8, "y": 8, "size": 112, "float": true,
+          "colours": { "#FFB02E": "mustard", "#00A6ED": "slate" } }
+      ]
+    },
+    {
+      "slug": "mobile-application",
+      "title": "Mobile Application",
+      "parts": [
+        { "emoji": "Mobile phone", "x": 8, "y": 8, "size": 112, "float": true,
+          "colours": { "#7167A4": "slate", "#321B41": "sage", "#00A6ED": "cream", "#FF822D": "teak", "#FCD53F": "green" } }
+      ]
+    },
+    {
+      "slug": "finance-and-accounting",
+      "title": "Finance & Accounting",
+      "parts": [
+        { "emoji": "Bar chart", "x": 4, "y": 4, "size": 96,
+          "colours": { "#E1D8EC": "sage", "#B4ACBC": "cream", "#00D26A": "green", "#F70A8D": "teak", "#00A6ED": "slate" } },
+        { "emoji": "Money bag", "x": 66, "y": 66, "size": 58, "float": true,
+          "colours": { "#F3C07B": "mustard", "#8C5543": "teak" } }
+      ]
+    }
+  ]
+}

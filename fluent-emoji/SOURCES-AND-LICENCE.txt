@@ -1,0 +1,23 @@
+LMS cover illustrations - sources and licence
+
+Source set: Microsoft Fluent Emoji, "Flat" style
+Source page: https://github.com/microsoft/fluentui-emoji
+Licence: MIT (free for commercial use, no payment; attribution in the site is not required).
+MIT asks that the copyright and licence notice stay with copies of the files, so keep this file
+and LICENSE-fluent-emoji.txt with them:
+  Copyright (c) Microsoft Corporation. Licensed under the MIT License.
+
+Changes made: every colour was swapped to the LMS palette only
+(green #5E8C31, slate #3A5A7A, mustard #E0B23A, cream #F6F1E8, sage #A7B8B3, teak #8A5A3B; no white, black or orange).
+Some covers combine two emoji into one picture. Each SVG has a slow up-and-down float animation (SMIL, 3s loop),
+which plays when used as <img src="...svg">. The PNG files (512 px, transparent) are the still version.
+
+Example covers and the emoji each one uses:
+  web-design              Desktop computer + Paintbrush
+  graphic-design          Artist palette + Pencil
+  personal-development    Seedling + Sparkles
+  it-and-software         Laptop + Gear
+  sales-marketing         Megaphone + Bullseye
+  art-and-humanities      Performing arts (masks)
+  mobile-application      Mobile phone
+  finance-and-accounting  Bar chart + Money bag

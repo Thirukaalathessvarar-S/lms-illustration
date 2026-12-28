@@ -1,0 +1,14 @@
+{
+  "name": "fluent-emoji-covers",
+  "private": true,
+  "type": "module",
+  "description": "Builds LMS cover illustrations from Microsoft Fluent Emoji Flat",
+  "scripts": {
+    "fetch": "node scripts/fetch-emoji.mjs",
+    "build": "node scripts/build-covers.mjs",
+    "png": "node scripts/export-png.mjs"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "2.6.2"
+  }
+}
